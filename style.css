@@ -1,0 +1,209 @@
+ :root{
+      --blue:#004B87;      /* Azul EMTU */
+      --red:#D32F2F;       /* Vermelho EMTU */
+      --teal:#00A79D;    
+      --gray:#F5F5F5;      /* Cinza neutro de fundo */
+      --text:#212121;      /* Preto suave */
+      --white:#ffffff;
+      --muted:#8B8B8B;
+      --radius:18px;
+      --shadow:0 10px 24px rgba(0,0,0,.08);
+      --yellow:#FBC02D;     /* Amarelo SOU */
+      --green:#00B140;      /* Verde SOU */
+    }
+    *{
+        box-sizing:border-box
+    }
+
+    html,body{
+        height:100%
+    }
+
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:linear-gradient(180deg,var(--gray),#fff 40%);
+    }
+    .app{
+      max-width: 1200px; /* ocupa bem no desktop */
+      width: 100%;/* boa prévia de mobile */
+      margin:0 auto;
+      min-height:100dvh;
+      display:flex;flex-direction:column;
+    }
+    header{
+      position:sticky; top:0; z-index:10;
+      background:rgba(255,255,255,.8);
+      backdrop-filter:saturate(180%) blur(10px);
+      border-bottom:1px solid #ececec;
+    }
+    .topbar{
+      display:flex;
+       align-items:center;
+        gap:12px;
+      padding:12px 16px;
+    }
+    .logo{
+      display:flex; 
+      align-items:center; 
+      gap:10px; 
+      font-weight:700; 
+      letter-spacing:.2px;
+    }
+    .logo-badge{
+      display:flex; 
+      gap:6px; 
+      align-items:center
+    }
+    .pill{
+      padding:4px 8px; 
+      border-radius:999px; 
+      font-size:11px; 
+      font-weight:700; 
+      color:#fff
+    }
+    .pill.blue{
+      background:var(--blue)
+    }
+    .pill.teal{
+      background:var(--teal)
+    }
+    .search{
+      display:flex; align-items:center; gap:8px;
+      background:var(--gray); border-radius:999px; padding:10px 12px; flex:1;
+    }
+    .search input{
+      border:none; outline:none; background:transparent; width:100%; font-size:14px}
+    main{flex:1; padding:16px; display:flex; flex-direction:column; gap:16px}
+
+    /* Hero / Planner */
+    .hero{
+      background:var(--white);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:16px;
+      position:relative;
+      overflow:hidden;
+    }
+    .hero .badge{position:absolute; right:12px; top:12px; background:var(--teal); color:#fff; padding:6px 10px; border-radius:999px; font-size:11px; font-weight:700}
+    .hero h1{font-size:18px; margin:0 0 8px}
+    .fields{display:flex; flex-direction:column; gap:10px; margin-top:8px}
+    .field{display:flex; gap:10px; align-items:center; background:#FAFAFA; border:1px solid #eee; border-radius:14px; padding:10px 12px}
+    .field input{border:none; outline:none; background:transparent; width:100%; font-size:15px}
+    .swap{border:none; background:var(--blue); color:#fff; border-radius:12px; padding:8px 10px; font-weight:700}
+    .cta{
+      display:flex; gap:10px; margin-top:12px;
+    }
+    .btn{appearance:none; border:none; border-radius:14px; padding:12px 14px; font-weight:700; cursor:pointer}
+    .btn-primary{background:var(--blue); color:#fff; flex:1}
+    .btn-accent{background:var(--red); color:#fff}
+
+     #btn-ver-opcoes {
+    background-color: #1a237e; /* azul ver-opcoes */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  #btn-ver-opcoes:hover {
+    background-color: #3949ab; /* azul mais claro ao passar o mouse */
+  }
+
+  #btn-ver-opcoes:active {
+    background-color: #0d144d; /* azul ainda mais escuro ao clicar */
+  }
+    /* Cards */
+    .grid{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 16px;
+    }
+   .card {
+    display: block; /* garante que se comporte como bloco */
+    text-decoration: none;
+    color: inherit;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 14px;
+    min-height: 92px;
+    position: relative;
+    overflow: hidden;
+    transition: transform .15s ease, box-shadow .15s ease;
+    cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.12);
+}
+
+    .card h3{margin:0 0 6px; font-size:14px}
+    .card p{margin:0; font-size:12px; color:var(--muted)}
+    .stripe{
+        position:absolute; 
+        inset:auto auto 0 0; 
+        height:4px;
+         width:100%;
+        }
+    .stripe.blue{background:var(--blue)}
+    .stripe.teal{background:var(--teal)}
+    .stripe.yellow{background:var(--yellow)}
+    .stripe.green{background:var(--green)}
+
+    /* Lista de rotas */
+    .routes{background:var(--white); border-radius:var(--radius); box-shadow:var(--shadow); padding:12px}
+    .chip{display:inline-flex; align-items:center; gap:8px; padding:8px 10px; background:#f7fbff; border:1px solid #e3eef8; border-radius:999px; font-size:12px; margin:6px 6px 0 0}
+    .chip .dot{width:10px; height:10px; border-radius:50%}
+    .dot.blue{background:var(--blue)}
+    .dot.teal{background:var(--teal)}
+    .chip small{color:var(--muted)}
+
+    /* Bottom nav */
+    .bottom{position:sticky; bottom:0; background:#fff; border-top:1px solid #eee}
+    .tabs{display:flex; justify-content:space-around; padding:10px 4px}
+    .tab{display:flex; flex-direction:column; align-items:center; gap:4px; font-size:11px; color:#4b4b4b; text-decoration:none}
+    .tab.active{color:var(--blue); font-weight:700}
+
+    /* Helpers */
+    .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0}
+    .spacer{height:6px}
+
+    /* Small motion */
+    @keyframes pop{0%{transform:scale(.98); opacity:.6} 100%{transform:scale(1); opacity:1}}
+    .hero, .card, .routes{animation:pop .25s ease}
+
+    @media (min-width: 768px) {
+  main {
+    padding: 24px 40px;
+    gap: 24px;
+  }
+  .hero h1 {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 768px) {
+  .bottom {
+    position: static;
+    border-top: none;
+  }
+  .tabs {
+    justify-content: flex-start;
+    gap: 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero .fields {
+    flex-direction: row;
+    gap: 16px;
+  }
+  .field {
+    flex: 1;
+  }
+}

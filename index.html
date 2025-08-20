@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mobiliza Vida</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="topbar">
+        <div class="logo" aria-label="SOU x EMTU">
+          <span> <a href="../index.html" style="text-decoration: none; color: inherit;">Mobiliza Vida</a></span>
+        </div>
+        
+      </div>
+    </header>
+
+    <main>
+      <!-- Planejador de viagem -->
+      <section class="hero" aria-labelledby="planner-title">
+        <span class="badge">Novo • Integra SP</span>
+        <h1 id="planner-title">Planeje sua rota</h1>
+        <div class="fields">
+          <div class="field">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 22s7-4.5 7-11a7 7 0 10-14 0c0 6.5 7 11 7 11z" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            <input placeholder="Origem" value="Americana, SP" />
+            
+            <button class="swap" title="Trocar origem/destino">⇅</button>
+          </div>
+          <div class="field">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="2"/></svg>
+            <input placeholder="Destino" value="Campinas, SP" />
+          </div>
+        </div>
+        <div class="cta">
+          <button class="btn btn-primary">Ver opções</button>
+        </div>
+      </section>
+
+      <!-- Atalhos -->
+      <section class="grid" aria-label="Atalhos">
+        <a class="card" href="linhaEMTU/linhaEMTU.html">
+          <div class="stripe blue"></div>
+          <h3>Linhas EMTU</h3>
+          <p>Intermunicipais e metropolitanas.</p>
+        </a>
+        <a class="card" href="linhaSOU/linhaSOU.html">
+          <div class="stripe yellow"></div>
+          <h3>Linhas SOU</h3>
+          <p>Urbanas locais nas cidades.</p>
+        </a>
+        <article class="card">
+          <div class="stripe teal"></div>
+          <h3>Bilhete & Integração</h3>
+          <p>Cartões, tarifas e descontos.</p>
+        </article>
+        <article class="card">
+          <div class="stripe green"></div>
+          <h3>Status em tempo real</h3>
+          <p>Chegadas, lotação e avisos.</p>
+        </article>
+      </section>
+
+      <!-- Rotas sugeridas -->
+      <section class="routes" aria-labelledby="routes-title">
+        <h2 id="routes-title" style="font-size:15px; margin:4px 0 6px">Sugestões rápidas</h2>
+        <div class="chips">
+          <span class="chip"><span class="dot blue"></span> 600 • Americana → Campinas <small>EMTU</small></span>
+          <span class="chip"><span class="dot teal"></span> 123 • Terminal Centro → UFSP <small>SOU</small></span>
+          <span class="chip"><span class="dot blue"></span> 687 • Sumaré → Campinas <small>EMTU</small></span>
+          <span class="chip"><span class="dot teal"></span> 010 • Circular Norte <small>SOU</small></span>
+        </div>
+      </section>
+
+      <div class="spacer"></div>
+    </main>
+
+    <!-- Navegação inferior -->
+    <nav class="bottom" aria-label="Navegação">
+      <div class="tabs">
+        <a class="tab active" href="#">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 10l9-7 9 7v9a2 2 0 0 1-2 2h-5V12H10v9H5a2 2 0 0 1-2-2v-9z" stroke="currentColor" stroke-width="2"/></svg>
+          <span>Início</span>
+        </a>
+        <a class="tab" href="#">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg>
+          <span>Rotas</span>
+        </a>
+        <a class="tab" href="#">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 20c1.5-3 4.5-5 8-5s6.5 2 8 5" stroke="currentColor" stroke-width="2"/></svg>
+          <span>Conta</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</body>
+</html>
